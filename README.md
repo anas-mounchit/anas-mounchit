@@ -1,12 +1,12 @@
 <!--
   ============================================================
    README de profil GitHub — anas-mounchit
-   À placer dans le dépôt : github.com/anas-mounchit/anas-mounchit   
+   À placer dans le dépôt : github.com/anas-mounchit/anas-mounchit
    (dépôt public + fichier nommé exactement README.md)
   ============================================================
--->    
+-->
 
-<div align="center">    
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6f42c1&height=180&section=header&text=Anas%20Mounchit&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student&descAlignY=55&descSize=18" width="100%" alt="banner" />
 
@@ -15,7 +15,7 @@
 </a>
 
 <br/>
-  
+
 <img src="https://komarev.com/ghpvc/?username=anas-mounchit&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
 <a href="https://github.com/anas-mounchit?tab=followers">
   <img src="https://img.shields.io/github/followers/anas-mounchit?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="followers" />
@@ -53,10 +53,15 @@ const anas = {
 
 ## 🛠️ Tech Stack
 
-<div align="center"> <img src="https://img.shields.io/badge/LANGAGES-0e75b6?style=for-the-badge&labelColor=0d1117" alt="Langages" /> <br /><br /> <img src="https://skillicons.dev/icons?i=php,ts,js,java,py,html,css&theme=dark" alt="languages" /> </div> <br /> <div align="center"> <img src="https://img.shields.io/badge/BACKEND-6f42c1?style=for-the-badge&labelColor=0d1117" alt="Backend" /> <br /><br /> <img src="https://skillicons.dev/icons?i=laravel,nestjs,nodejs,express,graphql,rabbitmq&theme=dark" alt="backend" /> </div> <br /> <div align="center"> <img src="https://img.shields.io/badge/FRONTEND-0e75b6?style=for-the-badge&labelColor=0d1117" alt="Frontend" /> <br /><br /> <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap,vite&theme=dark" alt="frontend" /> </div> <br /> <div align="center"> <img src="https://img.shields.io/badge/DATABASES-6f42c1?style=for-the-badge&labelColor=0d1117" alt="Databases" /> <br /><br /> <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,prisma&theme=dark" alt="databases" /> </div> <br /> <div align="center"> <img src="https://img.shields.io/badge/TESTING-0e75b6?style=for-the-badge&labelColor=0d1117" alt="Testing" /> <br /><br /> <img src="https://skillicons.dev/icons?i=jest,cypress,selenium,postman&theme=dark" alt="testing" /> </div> <br /> <div align="center"> <img src="https://img.shields.io/badge/DEVOPS%20%26%20TOOLS-6f42c1?style=for-the-badge&labelColor=0d1117" alt="DevOps and tools" /> <br /><br /> <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,vercel,git,github,vscode,figma&theme=dark&perline=9" alt="devops and tools" /> </div> 
-
-
-
+<div align="center"> <img src="https://img.shields.io/badge/LANGAGES-0e75b6?style=for-the-badge&labelColor=0d1117" alt="Langages" /> <br /><br /> <img src="https://skillicons.dev/icons?i=php,ts,js,java,py,html,css&theme=dark" alt="languages" /> </div>
+<br />
+<div align="center"> <img src="https://img.shields.io/badge/BACKEND-6f42c1?style=for-the-badge&labelColor=0d1117" alt="Backend" /> <br /><br /> <img src="https://skillicons.dev/icons?i=laravel,nestjs,nodejs,express&theme=dark" alt="backend" /> </div>
+<br />
+<div align="center"> <img src="https://img.shields.io/badge/FRONTEND-0e75b6?style=for-the-badge&labelColor=0d1117" alt="Frontend" /> <br /><br /> <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite&theme=dark" alt="frontend" /> </div>
+<br />
+<div align="center"> <img src="https://img.shields.io/badge/DATABASES-6f42c1?style=for-the-badge&labelColor=0d1117" alt="Databases" /> <br /><br /> <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" alt="databases" /> </div>
+<br />
+<div align="center"> <img src="https://img.shields.io/badge/DEVOPS%20%26%20TOOLS-0e75b6?style=for-the-badge&labelColor=0d1117" alt="DevOps and tools" /> <br /><br /> <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="devops and tools" /> </div>
 
 
 
@@ -71,8 +76,6 @@ const anas = {
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anas-mounchit&theme=tokyonight&utcOffset=1" width="49%" alt="Productive Time" />
 
 </div> -->
-
-
 
 
 
@@ -124,28 +127,14 @@ const anas = {
     <img src="https://skillicons.dev/icons?i=github&theme=dark" width="52" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://twitter.com/anasmounch" target="_blank" title="X / Twitter">
-    <img src="https://skillicons.dev/icons?i=twitter&theme=dark" width="52" alt="Twitter" />
-  </a>    
-  &nbsp;&nbsp;
   <a href="https://instagram.com/anas_mounchit" target="_blank" title="Instagram">
     <img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="52" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://stackoverflow.com/users/YOUR_SO_ID" target="_blank" title="Stack Overflow">
-    <img src="https://skillicons.dev/icons?i=stackoverflow&theme=dark" width="52" alt="Stack Overflow" />
   </a>
 </p>
 
 <p align="center">
   <a href="mailto:mounchitanas2@gmail.com"><b>mounchitanas2@gmail.com</b></a>
 </p>
-
-<!--
-  ℹ️ Facebook n'existe pas dans skillicons. Si tu y tiens vraiment, garde-le en badge :
-  <a href="https://fb.com/anas.mounchit"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
-  Sinon, mieux vaut le retirer d'un profil GitHub pro.
--->
 
 ---
 
