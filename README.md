@@ -119,7 +119,7 @@ const anas = {
     <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="52" alt="Gmail" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" title="LinkedIn">
+  <a href="https://www.linkedin.com/in/anas-mounchit-8048a9268/" target="_blank" title="LinkedIn">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="52" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
